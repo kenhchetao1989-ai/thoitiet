@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T10:52:45Z",
-  "last_attempt_at": "2026-11-29T10:52:45Z",
-  "last_success_at": "2026-11-29T10:52:45Z",
-  "status": "degraded",
+  "generated_at": "2026-11-29T18:59:19Z",
+  "last_attempt_at": "2026-11-29T18:59:19Z",
+  "last_success_at": "2026-11-29T18:59:19Z",
+  "status": "ok",
   "provider": {
     "name": "Open-Meteo (tham khảo, không phải nguồn chính thức Việt Nam)",
     "url": "https://open-meteo.com/",
@@ -38,22 +38,22 @@
       "longitude": 105.8542,
       "source_name": "Open-Meteo (tham khảo, không phải nguồn chính thức Việt Nam)",
       "source_url": "https://open-meteo.com/",
-      "fetched_at": "2026-11-29T02:28:09Z",
-      "published_at": "2026-11-29T09:15",
-      "stale": true,
+      "fetched_at": "2026-11-29T18:59:19Z",
+      "published_at": "2026-11-30T01:45",
+      "stale": false,
       "current": {
-        "temperature_c": 21.4,
-        "relative_humidity_percent": 61,
-        "apparent_temperature_c": 21.3,
+        "temperature_c": 17.5,
+        "relative_humidity_percent": 78,
+        "apparent_temperature_c": 18.2,
         "precipitation_mm": 0.0,
-        "weather_code": 0,
-        "wind_speed_kph": 8.1,
-        "wind_direction_deg": 356
+        "weather_code": 1,
+        "wind_speed_kph": 3.3,
+        "wind_direction_deg": 9
       },
       "daily": {
-        "temperature_max_c": 26.4,
-        "temperature_min_c": 16.2,
-        "precipitation_probability_max_percent": 0
+        "temperature_max_c": 24.7,
+        "temperature_min_c": 17.1,
+        "precipitation_probability_max_percent": 4
       }
     },
     {
@@ -63,21 +63,21 @@
       "longitude": 108.2022,
       "source_name": "Open-Meteo (tham khảo, không phải nguồn chính thức Việt Nam)",
       "source_url": "https://open-meteo.com/",
-      "fetched_at": "2026-11-29T02:28:09Z",
-      "published_at": "2026-11-29T09:15",
-      "stale": true,
+      "fetched_at": "2026-11-29T18:59:19Z",
+      "published_at": "2026-11-30T01:45",
+      "stale": false,
       "current": {
-        "temperature_c": 26.0,
-        "relative_humidity_percent": 75,
-        "apparent_temperature_c": 28.1,
-        "precipitation_mm": 0.0,
-        "weather_code": 3,
-        "wind_speed_kph": 16.2,
-        "wind_direction_deg": 56
+        "temperature_c": 23.9,
+        "relative_humidity_percent": 93,
+        "apparent_temperature_c": 28.8,
+        "precipitation_mm": 0.1,
+        "weather_code": 51,
+        "wind_speed_kph": 3.1,
+        "wind_direction_deg": 21
       },
       "daily": {
-        "temperature_max_c": 27.1,
-        "temperature_min_c": 23.4,
+        "temperature_max_c": 27.7,
+        "temperature_min_c": 23.9,
         "precipitation_probability_max_percent": 100
       }
     },
@@ -88,29 +88,26 @@
       "longitude": 106.6297,
       "source_name": "Open-Meteo (tham khảo, không phải nguồn chính thức Việt Nam)",
       "source_url": "https://open-meteo.com/",
-      "fetched_at": "2026-11-29T10:52:45Z",
-      "published_at": "2026-11-29T17:45",
+      "fetched_at": "2026-11-29T18:59:19Z",
+      "published_at": "2026-11-30T01:45",
       "stale": false,
       "current": {
-        "temperature_c": 26.3,
-        "relative_humidity_percent": 95,
-        "apparent_temperature_c": 32.6,
+        "temperature_c": 25.4,
+        "relative_humidity_percent": 98,
+        "apparent_temperature_c": 31.6,
         "precipitation_mm": 0.0,
-        "weather_code": 3,
-        "wind_speed_kph": 4.7,
-        "wind_direction_deg": 313
+        "weather_code": 0,
+        "wind_speed_kph": 3.5,
+        "wind_direction_deg": 282
       },
       "daily": {
-        "temperature_max_c": 30.7,
-        "temperature_min_c": 25.1,
-        "precipitation_probability_max_percent": 86
+        "temperature_max_c": 32.9,
+        "temperature_min_c": 24.6,
+        "precipitation_probability_max_percent": 43
       }
     }
   ],
   "storms": [],
   "warnings": [],
-  "errors": [
-    "Không lấy được dữ liệu cho Hà Nội: sau 4 lần thử vẫn thất bại: <urlopen error _ssl.c:1129: The handshake operation timed out>",
-    "Không lấy được dữ liệu cho Đà Nẵng: sau 4 lần thử vẫn thất bại: <urlopen error _ssl.c:1129: The handshake operation timed out>"
-  ]
+  "errors": []
 }
