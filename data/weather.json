@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T10:09:46Z",
-  "last_attempt_at": "2026-12-02T10:09:46Z",
-  "last_success_at": "2026-12-02T10:09:46Z",
-  "status": "degraded",
+  "generated_at": "2026-12-03T12:35:26Z",
+  "last_attempt_at": "2026-12-03T12:35:26Z",
+  "last_success_at": "2026-12-03T12:35:26Z",
+  "status": "ok",
   "provider": {
     "name": "Open-Meteo (tham khảo, không phải nguồn chính thức Việt Nam)",
     "url": "https://open-meteo.com/",
@@ -38,22 +38,22 @@
       "longitude": 105.8542,
       "source_name": "Open-Meteo (tham khảo, không phải nguồn chính thức Việt Nam)",
       "source_url": "https://open-meteo.com/",
-      "fetched_at": "2026-12-01T11:55:33Z",
-      "published_at": "2026-12-01T18:45",
-      "stale": true,
+      "fetched_at": "2026-12-03T12:35:26Z",
+      "published_at": "2026-12-03T19:30",
+      "stale": false,
       "current": {
-        "temperature_c": 23.6,
-        "relative_humidity_percent": 92,
-        "apparent_temperature_c": 27.4,
-        "precipitation_mm": 0.03,
-        "weather_code": 51,
-        "wind_speed_kph": 8.4,
-        "wind_direction_deg": 135
+        "temperature_c": 24.0,
+        "relative_humidity_percent": 80,
+        "apparent_temperature_c": 26.6,
+        "precipitation_mm": 0.0,
+        "weather_code": 1,
+        "wind_speed_kph": 9.5,
+        "wind_direction_deg": 147
       },
       "daily": {
-        "temperature_max_c": 25.2,
-        "temperature_min_c": 20.3,
-        "precipitation_probability_max_percent": 78
+        "temperature_max_c": 28.3,
+        "temperature_min_c": 21.8,
+        "precipitation_probability_max_percent": 81
       }
     },
     {
@@ -63,22 +63,22 @@
       "longitude": 108.2022,
       "source_name": "Open-Meteo (tham khảo, không phải nguồn chính thức Việt Nam)",
       "source_url": "https://open-meteo.com/",
-      "fetched_at": "2026-12-02T10:09:46Z",
-      "published_at": "2026-12-02T17:00",
+      "fetched_at": "2026-12-03T12:35:26Z",
+      "published_at": "2026-12-03T19:30",
       "stale": false,
       "current": {
-        "temperature_c": 26.7,
-        "relative_humidity_percent": 81,
-        "apparent_temperature_c": 31.1,
-        "precipitation_mm": 0.03,
+        "temperature_c": 24.9,
+        "relative_humidity_percent": 93,
+        "apparent_temperature_c": 29.9,
+        "precipitation_mm": 0.05,
         "weather_code": 51,
-        "wind_speed_kph": 7.7,
-        "wind_direction_deg": 53
+        "wind_speed_kph": 6.1,
+        "wind_direction_deg": 358
       },
       "daily": {
-        "temperature_max_c": 28.4,
-        "temperature_min_c": 23.8,
-        "precipitation_probability_max_percent": 98
+        "temperature_max_c": 28.2,
+        "temperature_min_c": 24.1,
+        "precipitation_probability_max_percent": 100
       }
     },
     {
@@ -88,28 +88,26 @@
       "longitude": 106.6297,
       "source_name": "Open-Meteo (tham khảo, không phải nguồn chính thức Việt Nam)",
       "source_url": "https://open-meteo.com/",
-      "fetched_at": "2026-12-02T10:09:46Z",
-      "published_at": "2026-12-02T17:00",
+      "fetched_at": "2026-12-03T12:35:26Z",
+      "published_at": "2026-12-03T19:30",
       "stale": false,
       "current": {
-        "temperature_c": 31.4,
-        "relative_humidity_percent": 59,
-        "apparent_temperature_c": 35.7,
+        "temperature_c": 27.5,
+        "relative_humidity_percent": 87,
+        "apparent_temperature_c": 33.4,
         "precipitation_mm": 0.0,
-        "weather_code": 0,
+        "weather_code": 3,
         "wind_speed_kph": 6.2,
-        "wind_direction_deg": 98
+        "wind_direction_deg": 282
       },
       "daily": {
-        "temperature_max_c": 33.3,
-        "temperature_min_c": 25.3,
-        "precipitation_probability_max_percent": 63
+        "temperature_max_c": 33.7,
+        "temperature_min_c": 25.4,
+        "precipitation_probability_max_percent": 84
       }
     }
   ],
   "storms": [],
   "warnings": [],
-  "errors": [
-    "Không lấy được dữ liệu cho Hà Nội: sau 4 lần thử vẫn thất bại: <urlopen error _ssl.c:1129: The handshake operation timed out>"
-  ]
+  "errors": []
 }
