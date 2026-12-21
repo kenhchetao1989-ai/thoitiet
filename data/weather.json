@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T00:54:20Z",
-  "last_attempt_at": "2026-12-21T00:54:20Z",
-  "last_success_at": "2026-12-21T00:54:20Z",
+  "generated_at": "2026-12-21T06:52:22Z",
+  "last_attempt_at": "2026-12-21T06:52:22Z",
+  "last_success_at": "2026-12-21T06:52:22Z",
   "status": "ok",
   "provider": {
     "name": "Open-Meteo (tham khảo, không phải nguồn chính thức Việt Nam)",
@@ -38,21 +38,21 @@
       "longitude": 105.8542,
       "source_name": "Open-Meteo (tham khảo, không phải nguồn chính thức Việt Nam)",
       "source_url": "https://open-meteo.com/",
-      "fetched_at": "2026-12-21T00:54:20Z",
-      "published_at": "2026-12-21T07:45",
+      "fetched_at": "2026-12-21T06:52:22Z",
+      "published_at": "2026-12-21T13:45",
       "stale": false,
       "current": {
-        "temperature_c": 9.9,
-        "relative_humidity_percent": 55,
-        "apparent_temperature_c": 6.4,
+        "temperature_c": 15.8,
+        "relative_humidity_percent": 49,
+        "apparent_temperature_c": 14.6,
         "precipitation_mm": 0.0,
-        "weather_code": 1,
-        "wind_speed_kph": 11.2,
-        "wind_direction_deg": 15
+        "weather_code": 3,
+        "wind_speed_kph": 2.5,
+        "wind_direction_deg": 4
       },
       "daily": {
-        "temperature_max_c": 16.1,
-        "temperature_min_c": 8.9,
+        "temperature_max_c": 16.2,
+        "temperature_min_c": 9.4,
         "precipitation_probability_max_percent": 0
       }
     },
@@ -63,21 +63,21 @@
       "longitude": 108.2022,
       "source_name": "Open-Meteo (tham khảo, không phải nguồn chính thức Việt Nam)",
       "source_url": "https://open-meteo.com/",
-      "fetched_at": "2026-12-21T00:54:20Z",
-      "published_at": "2026-12-21T07:45",
+      "fetched_at": "2026-12-21T06:52:22Z",
+      "published_at": "2026-12-21T13:45",
       "stale": false,
       "current": {
-        "temperature_c": 21.4,
-        "relative_humidity_percent": 83,
-        "apparent_temperature_c": 22.3,
+        "temperature_c": 22.3,
+        "relative_humidity_percent": 77,
+        "apparent_temperature_c": 22.8,
         "precipitation_mm": 0.05,
         "weather_code": 51,
-        "wind_speed_kph": 15.2,
-        "wind_direction_deg": 14
+        "wind_speed_kph": 16.6,
+        "wind_direction_deg": 22
       },
       "daily": {
-        "temperature_max_c": 22.0,
-        "temperature_min_c": 19.2,
+        "temperature_max_c": 22.6,
+        "temperature_min_c": 19.0,
         "precipitation_probability_max_percent": 100
       }
     },
@@ -88,22 +88,22 @@
       "longitude": 106.6297,
       "source_name": "Open-Meteo (tham khảo, không phải nguồn chính thức Việt Nam)",
       "source_url": "https://open-meteo.com/",
-      "fetched_at": "2026-12-21T00:54:20Z",
-      "published_at": "2026-12-21T07:45",
+      "fetched_at": "2026-12-21T06:52:22Z",
+      "published_at": "2026-12-21T13:45",
       "stale": false,
       "current": {
-        "temperature_c": 27.1,
-        "relative_humidity_percent": 58,
-        "apparent_temperature_c": 28.4,
+        "temperature_c": 33.0,
+        "relative_humidity_percent": 43,
+        "apparent_temperature_c": 34.1,
         "precipitation_mm": 0.0,
         "weather_code": 3,
-        "wind_speed_kph": 11.8,
-        "wind_direction_deg": 31
+        "wind_speed_kph": 15.8,
+        "wind_direction_deg": 34
       },
       "daily": {
-        "temperature_max_c": 32.2,
-        "temperature_min_c": 25.1,
-        "precipitation_probability_max_percent": 37
+        "temperature_max_c": 33.3,
+        "temperature_min_c": 24.9,
+        "precipitation_probability_max_percent": 45
       }
     }
   ],
